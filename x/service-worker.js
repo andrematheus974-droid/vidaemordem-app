@@ -1,0 +1,4 @@
+const C='vo-v13';
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','app.css','app.js','levar.js','ferramentas.js','automatico.js','automatico.css','novo.css','novo.js','presentes.js','foco.js','dinheiro.js','codigos.js','extras.js','extras.css','imagens/dinheiro-dentro.webp','fontes/titulo.woff2','fontes/texto.woff2','dados/modulos-1.js','dados/modulos-2.js','dados/modulos-3.js','dados/modulos-4.js','dados/receitas.js','instalar.html'])))});
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;if(/\/(dinheiro|obrigado)\//.test(new URL(e.request.url).pathname))return;e.respondWith(fetch(e.request).then(r=>{const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp));return r}).catch(()=>caches.match(e.request)))});

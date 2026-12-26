@@ -1,0 +1,31 @@
+.ex-it{display:flex;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px;margin-top:10px;text-decoration:none;color:var(--ink)}
+.ex-it .e{font-size:26px;width:44px;height:44px;border-radius:12px;background:var(--lil);display:flex;align-items:center;justify-content:center;flex:none}
+.ex-it .tx{flex:1;min-width:0}.ex-it b{display:block;font-size:15.5px}.ex-it small{display:block;color:var(--mut);font-size:13px;line-height:1.35}
+.ex-it em{font-style:normal;font-size:12px;font-weight:800;color:var(--mut)}.ex-it.ok em{color:var(--ok)}.ex-it.ok{border-color:#BDE9D6}
+.ex-kit{margin-top:18px;border:2px solid var(--p);position:relative}.ex-kit .tg,.ex-bn .tg{display:inline-block;background:var(--pd);color:#FFD15C;font-weight:800;font-size:11px;letter-spacing:.06em;border-radius:99px;padding:2px 9px}
+.ex-kit b{display:block;font-size:18px;margin-top:6px}.ex-kit p{font-size:14px;margin:4px 0 8px}.ex-kit .pr{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}.ex-kit s{color:var(--red);font-weight:700}.ex-kit strong{font-size:26px;color:var(--ok)}
+.ex-cod{margin-top:18px}.ex-cod b{display:block;font-size:16px}.ex-cod .inp{margin-top:10px}.ex-er{color:var(--red);font-size:13.5px;min-height:18px;margin:6px 0}
+.ex-k{background:var(--pd);color:#fff;border-radius:18px;padding:18px;margin-top:16px}.ex-k span{font-size:12px;font-weight:800;opacity:.85}.ex-k h1{color:#fff;font-size:22px;line-height:1.2;margin-top:6px}
+.ex-ls{margin:6px 0 0 18px;font-size:15px}.ex-ls li{margin:6px 0}
+.ex-hero{text-align:center;padding:26px 6px 18px}.ex-hero span{font-size:46px}.ex-hero h1{font-size:23px;line-height:1.2;color:var(--ink);margin:8px 0}.ex-hero p{font-size:15px;margin-bottom:8px}
+.ex-pq{font-size:12px;font-weight:800;color:var(--p);margin-top:16px;letter-spacing:.04em}
+.ex-ck{display:flex;gap:8px;align-items:center;font-size:13.5px;margin-top:10px;color:var(--txt)}
+.ex-ln{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:8px}.ex-ln .dt{font-size:12px;font-weight:800;color:var(--p);flex:none}.ex-ln b{flex:1;font-size:14.5px}.ex-ln button{color:var(--mut);font-size:15px;padding:4px 6px}
+.ex-seg{display:flex;gap:6px;margin-top:12px}.ex-seg button{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:8px 2px;font-size:12px;font-weight:800;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:2px}.ex-seg button i{font-style:normal;font-size:17px}.ex-seg button.on{border-color:var(--p);color:var(--p);background:var(--lil2)}
+.ex-days{display:flex;gap:5px;margin-top:14px}.ex-days button{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:6px 0;display:flex;flex-direction:column;align-items:center;font-weight:800;color:var(--ink)}.ex-days small{font-size:10.5px;color:var(--mut)}.ex-days button.on{background:var(--p);border-color:var(--p);color:#fff}.ex-days button.on small{color:#fff}.ex-days button.cor{box-shadow:inset 0 -3px 0 var(--sun)}
+.ex-av{background:#FFF6DD;border:1px solid #F5D98A;border-radius:12px;padding:10px 12px;margin-top:12px;font-size:14px}
+.ex-tk{display:flex;align-items:center;gap:10px;width:100%;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:11px 12px;margin-top:8px;text-align:left;font-size:14.5px;color:var(--ink)}
+.ex-tk .c{flex:0 0 22px;height:22px;border-radius:50%;border:2px solid #CFC8E3;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:900}
+.ex-tk.ok{background:var(--okb)}.ex-tk.ok .c{background:var(--ok);border-color:var(--ok)}.ex-tk.ok .t{color:var(--mut);text-decoration:line-through}.ex-tk .t{flex:1;line-height:1.35}.ex-tk small{color:var(--mut)}.ex-tk em{font-style:normal;font-weight:800;color:var(--p)}
+.ex-mini{font-size:13px;font-weight:700;color:var(--p);padding:8px 2px}
+.ex-pri .hd{display:flex;justify-content:space-between;align-items:center}.ex-pri .hd span{font-weight:800;color:var(--p)}.ex-pri{margin-top:12px}
+.ex-bar{height:8px;background:var(--lil);border-radius:9px;overflow:hidden;margin:8px 0 2px}.ex-bar i{display:block;height:100%;background:var(--ok);border-radius:9px}
+.ex-bn{margin-top:14px;background:var(--lil2)}.ex-bn b{display:block;margin-top:6px}.ex-bn p{font-size:14px;margin-top:2px}
+.ex-pausa{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin-top:7px;font-size:14.5px;color:var(--ink)}
+.ex-st{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;margin-top:10px}.ex-st em{flex:0 0 24px;height:24px;border-radius:50%;background:var(--p);color:#fff;font-style:normal;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+.ex-x{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin-top:8px}.ex-x b{display:block;font-size:14.5px}.ex-x p{font-size:14px;margin-top:2px}
+.ex-ap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.ex-ap button{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 10px;text-align:left;font-size:13.5px;font-weight:800;color:var(--ink);display:flex;gap:8px;align-items:center;line-height:1.25}.ex-ap button span{font-size:22px}.ex-ap button.on{border-color:var(--p);background:var(--lil2)}
+.ex-res{margin-top:14px;border:2px solid var(--p)}.ex-res>b{font-size:17px}
+.ex-fb{width:100%;text-align:left;font-size:22px}
+.ex-rs{margin-top:14px;text-align:center}.ex-rs small{font-size:11.5px;font-weight:800;color:var(--mut)}.ex-rs b{display:block;font-size:30px;color:var(--ok)}.ex-rs span{font-size:13px;color:var(--mut)}
+.ex-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:14px}.ex-grid button{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:7px 2px;display:flex;flex-direction:column;align-items:center;color:var(--ink)}.ex-grid small{font-size:10px;color:var(--mut)}.ex-grid b{font-size:13px}.ex-grid button.ok{background:var(--ok);border-color:var(--ok)}.ex-grid button.ok b,.ex-grid button.ok small{color:#fff}
