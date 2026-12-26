@@ -18,6 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: mkdir -p _site && for z in site-*.zip; do unzip -o -q "$z" -d _site; done && touch _site/.nojekyll
+      - run: if [ -d x ]; then cp -r x/. _site/; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
