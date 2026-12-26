@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vida em Ordem | Dinheiro em Ordem</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#8B5CF6">
+<link rel="icon" href="../imagens/icone-v2-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&display=swap" rel="stylesheet">
+<!-- PIXEL DA META -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1613666967058364');fbq('track','PageView');</script>
+<style>
+:root{--c:#8B5CF6;--cd:#6D28D9;--cl:#D8C8FB;--bg1:#F5F0FF;--ink:#151515;--txt:#3d3d3d;--muted:#6b6b6b;--vinho:#2E1065;--green:#16A34A;--gd:#0f7a37;--red:#DC2626}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#fff;color:var(--txt);font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:480px;margin:0 auto;padding:0 16px 40px;text-align:center}
+.logo{display:inline-flex;align-items:center;gap:7px;font-weight:900;font-size:16px;letter-spacing:.04em;color:var(--vinho);margin:14px 0 10px}
+.logo svg{width:22px;height:22px}
+/* progresso */
+.prog{background:var(--bg1);border:1.5px solid var(--cl);border-radius:14px;padding:10px 12px;text-align:left}
+.prog .t{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;color:var(--vinho)}
+.prog .t b{color:var(--green)}
+.prog .bar{height:10px;border-radius:99px;background:#fff;margin-top:7px;overflow:hidden;border:1px solid var(--cl)}
+.prog .bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--c),var(--cd));transition:width 1.4s ease}
+.prog small{display:block;font-size:12px;color:var(--muted);margin-top:5px}
+.alerta{display:inline-block;margin:16px 0 6px;background:#FDE8E8;color:var(--red);font-weight:900;font-size:13px;letter-spacing:.05em;padding:6px 12px;border-radius:99px}
+h1{font-size:27px;line-height:1.18;font-weight:900;color:var(--ink);letter-spacing:-.01em;margin:6px 0 10px}
+h1 .hl{color:var(--cd)}
+.sub{font-size:16.5px;color:var(--txt);margin-bottom:6px}
+.sub b{color:var(--vinho)}
+h2{font-size:21px;line-height:1.25;font-weight:900;color:var(--ink);margin:30px 0 6px}
+h2 .hl{color:var(--cd)}
+.muted{font-size:14.5px;color:var(--muted)}
+/* botões */
+.cta{display:block;width:100%;border:0;border-radius:14px;padding:17px 14px;font-family:inherit;font-weight:900;font-size:18px;color:#fff;background:var(--green);box-shadow:0 5px 0 var(--gd);cursor:pointer;text-align:center;text-decoration:none;margin:18px 0 8px;animation:pulse 2.2s infinite;line-height:1.25}
+.cta small{display:block;font-size:12.5px;font-weight:600;opacity:.92;margin-top:2px}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.nao{display:block;margin:14px auto 0;font-size:13.5px;color:var(--muted);text-decoration:underline;text-underline-offset:3px;background:none;border:0;font-family:inherit;cursor:pointer}
+/* botões da Cakto com o nosso visual */
+cakto-upsell-buttons.ck{display:block;margin-top:18px}
+.nao[hidden]{display:none}
+cakto-upsell-accept{display:block;width:100%;animation:pulse 2.2s infinite}
+cakto-upsell-accept::part(button){display:block;width:100%;border:0;border-radius:14px;padding:17px 14px;font-family:'Inter',system-ui,sans-serif;font-weight:900;font-size:18px;line-height:1.25;color:#fff;background:var(--green);box-shadow:0 5px 0 var(--gd);cursor:pointer}
+cakto-upsell-accept::part(button):disabled{opacity:.6}
+cakto-upsell-reject{display:block;text-align:center;margin-top:8px}
+cakto-upsell-reject::part(button){font-family:'Inter',system-ui,sans-serif;font-size:13.5px;font-weight:400;color:var(--muted);text-decoration:underline;text-underline-offset:3px;background:none;border:0;cursor:pointer;margin-top:6px}
+/* áudio estilo WhatsApp */
+.wa2{margin:16px 0 4px;background:#EFEAE2;border-radius:16px;padding:12px 10px}
+.wa2 .bub{display:flex;align-items:center;gap:10px;background:#fff;border-radius:4px 14px 14px 14px;padding:10px 10px 8px 6px;box-shadow:0 1px 1.5px rgba(0,0,0,.13);position:relative;text-align:left}
+.wa2 .bub::before{content:'';position:absolute;left:-8px;top:0;border-top:10px solid #fff;border-left:9px solid transparent}
+.wa2 .pl{flex:0 0 40px;height:40px;border:0;background:none;color:#54656F;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.wa2 .pl svg{width:30px;height:30px}
+.wa2 .wv{flex:1;min-width:0}
+.wa2 .bars{position:relative;height:30px;display:flex;align-items:center;gap:2px;cursor:pointer}
+.wa2 .bars i{flex:1;min-width:2px;max-width:3.5px;border-radius:2px;background:#B7C0C4}
+.wa2 .bars i.on{background:#4FB6EC}
+.wa2 .dot{position:absolute;top:50%;left:0;width:13px;height:13px;border-radius:50%;background:#4FB6EC;transform:translate(-50%,-50%);box-shadow:0 0 0 2px #fff}
+.wa2 .tm{display:flex;justify-content:space-between;font-size:11.5px;color:#667781;margin-top:3px}
+.wa2 .av{flex:0 0 50px;height:50px;border-radius:50%;position:relative;background:#EDE4FF}
+.wa2 .av img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.wa2 .mic{position:absolute;left:-4px;bottom:-2px;width:20px;height:20px;border-radius:50%;background:#fff;color:#25D366;display:flex;align-items:center;justify-content:center}
+.wa2 .mic svg{width:15px;height:15px}
+.wa2.tocando .mic{color:#4FB6EC}
+.wa2 .toque{display:none;margin:8px 0 0;font-size:14px;font-weight:800;color:var(--cd)}
+.wa2.travado .toque{display:block;animation:pulse 1.6s infinite}
+.wa2.travado .pl{color:var(--cd);animation:pulse 1.6s infinite}
+.wa2 .quem{font-size:12px;font-weight:700;color:#667781;text-align:left;margin:0 0 6px 4px}
+/* conceito */
+.conceito{background:var(--vinho);color:#fff;border-radius:18px;padding:18px 16px;margin:26px 0 0}
+.conceito .eq{font-size:13px;font-weight:800;letter-spacing:.08em;color:#FFD15C}
+.conceito h3{font-size:22px;font-weight:900;line-height:1.2;margin:6px 0 6px}
+.conceito p{font-size:15px;opacity:.95}
+/* esteira dos assistentes */
+.esteira{overflow:hidden;margin:10px -16px 0;padding:6px 0 10px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.esteira .trilho{display:flex;gap:10px;width:max-content;animation:esteira 50s linear infinite;will-change:transform}
+.esteira.pausa .trilho{animation-play-state:paused}
+@keyframes esteira{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 5px))}}
+.ag{all:unset;box-sizing:border-box;display:block;flex:0 0 172px;background:#fff;border:2px solid #E6DCFA;border-radius:16px;overflow:hidden;text-align:left;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.05);transition:border-color .15s}
+.ag.sel{border-color:var(--c);box-shadow:0 0 0 3px rgba(139,92,246,.22)}
+.ag .ph{display:flex;position:relative;aspect-ratio:4/3;background:linear-gradient(135deg,#EDE4FF,#D8C8FB);display:flex;align-items:center;justify-content:center;font-size:44px}
+.ag .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ag .live{position:absolute;top:7px;left:7px;font-size:10px;font-weight:900;letter-spacing:.05em;color:#fff;background:rgba(22,163,74,.92);border-radius:99px;padding:2px 7px;display:flex;align-items:center;gap:4px}
+.ag .live::before{content:'';width:5px;height:5px;border-radius:50%;background:#fff;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+.ag .tx{display:block;padding:8px 10px 10px}
+.ag b{display:block;font-size:14.5px;font-weight:800;color:var(--ink);line-height:1.2}
+.ag small{display:block;font-size:12px;color:var(--muted);line-height:1.3;margin-top:2px}
+.tela{margin-top:4px;border-radius:16px;overflow:hidden;border:1.5px solid #E6DED9;text-align:left;background:#EFEAE2}
+.tela .topo{display:flex;align-items:center;gap:10px;background:var(--c);color:#fff;padding:9px 12px}
+.tela .fa{flex:0 0 36px;height:36px;border-radius:50%;background:#EDE4FF;display:flex;align-items:center;justify-content:center;font-size:19px;overflow:hidden;position:relative}
+.tela .fa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tela .tn b{display:block;font-size:15px;font-weight:800;line-height:1.2}
+.tela .tn small{display:block;font-size:11.5px;opacity:.9}
+.conv{display:flex;flex-direction:column;gap:8px;padding:12px 10px;min-height:210px}
+.msg{max-width:86%;padding:8px 11px;border-radius:12px;font-size:14px;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.08);white-space:pre-line}
+.msg.me{align-self:flex-end;background:#D9FDD3;border-top-right-radius:3px}
+.msg.ai{align-self:flex-start;background:#fff;border-top-left-radius:3px}
+.msg.ai b{color:var(--cd)}
+.typing{align-self:flex-start;background:#fff;border-radius:12px;padding:10px 12px;display:flex;gap:4px}
+.typing i{width:6px;height:6px;border-radius:50%;background:#9AA5AB;animation:tp 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.dica{font-size:13px;color:var(--muted);margin-top:8px}
+.vt{font-size:13px;font-weight:800;color:var(--vinho);letter-spacing:.02em;margin:22px 0 0}
+/* comparação */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;text-align:left}
+.cmp>div{border-radius:16px;padding:14px 12px}
+.cmp .no{background:#F6F2F0}
+.cmp .yes{background:#E7F7EC;border:2px solid var(--green)}
+.cmp b{display:block;font-size:13px;font-weight:900;margin-bottom:8px;text-align:center;line-height:1.25}
+.cmp .no b{color:var(--muted)} .cmp .yes b{color:var(--gd)}
+.cmp p{font-size:13.5px;margin:7px 0;color:var(--ink);line-height:1.35}
+.ganhos{display:flex;justify-content:space-between;gap:8px;margin-top:12px}
+.ganhos div{flex:1;background:var(--bg1);border-radius:12px;padding:10px 4px;font-size:11.5px;font-weight:700;color:var(--muted);line-height:1.2}
+.ganhos b{display:block;font-size:17px;font-weight:900;color:var(--cd)}
+/* preço */
+.valor{margin-top:8px;border:1.5px solid #eee;border-radius:14px;padding:4px 12px;text-align:left}
+.valor div{display:flex;justify-content:space-between;gap:8px;padding:4px 0;border-bottom:1px dashed #eee;font-size:13px;color:var(--ink)}
+.valor div:last-child{border:0}
+.valor em{font-style:normal;font-weight:700;color:var(--muted);text-decoration:line-through}
+.valor .tot{font-weight:900;font-size:14.5px;padding:7px 0 5px}
+.valor .tot em{color:var(--red)}
+.timer{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;border-radius:12px;padding:9px 12px;margin:18px 0 0;font-size:14.5px;font-weight:700;box-shadow:0 4px 0 #A51C1C}
+.timer b{font-size:20px;font-weight:900;color:var(--red);background:#fff;border-radius:8px;padding:2px 10px;font-variant-numeric:tabular-nums}
+.preco{margin-top:14px}
+.preco .de{font-size:18px;font-weight:800;color:var(--red);text-decoration:line-through}
+.preco .por{font-size:15px;font-weight:700;color:var(--ink)}
+.preco .val{font-size:46px;font-weight:900;color:var(--green);line-height:1.05;letter-spacing:-.02em}
+.preco small{display:block;font-size:13.5px;color:var(--muted)}
+.garantia{display:flex;gap:12px;align-items:center;background:var(--bg1);border-radius:16px;padding:12px 14px;margin-top:14px;text-align:left;font-size:13.5px;color:var(--ink)}
+.garantia .s{flex:0 0 88px;height:88px;position:relative}
+.garantia .s img{width:100%;height:100%;object-fit:contain}
+.garantia .s span{display:none}
+.garantia .s.css span{display:flex;width:100%;height:100%;border-radius:50%;flex-direction:column;align-items:center;justify-content:center;font-weight:900;line-height:1;font-size:24px;color:#5A3A08;background:radial-gradient(circle at 35% 30%,#FFF1B8,#E9B949 45%,#B8862B 100%);box-shadow:inset 0 0 0 3px #FBE39A,inset 0 0 0 5px #B8862B,0 3px 8px rgba(0,0,0,.18)}
+.garantia .s.css small{font-size:9px;letter-spacing:.08em;margin-top:2px}
+.rod{font-size:11.5px;color:#9a9a9a;margin-top:26px}
+</style>
+<style>
+.btn-sim{display:block;width:100%;border:0;border-radius:14px;padding:17px 14px;font-family:'Inter',system-ui,sans-serif;font-weight:900;font-size:18px;line-height:1.25;color:#fff;background:var(--green);box-shadow:0 5px 0 var(--gd);cursor:pointer;margin-top:18px;animation:pulse 2.2s infinite;text-decoration:none}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.pa-promessa{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:14px}
+.pa-promessa div{background:var(--bg1);border-radius:12px;padding:9px 3px;font-size:11px;font-weight:700;color:var(--vinho);line-height:1.2}
+.pa-promessa i{display:block;font-style:normal;font-size:22px;margin-bottom:3px}
+.cel{margin:14px auto 0;max-width:340px;border:9px solid #1d1d1f;border-radius:34px;background:#FAF7FF;overflow:hidden;text-align:left;box-shadow:0 12px 30px rgba(46,16,101,.18);position:relative}
+.cel .nt{height:20px;background:#1d1d1f;width:42%;margin:0 auto;border-radius:0 0 14px 14px}
+.cel .hd{background:var(--c);color:#fff;padding:10px 14px}
+.cel .hd b{display:block;font-size:15px;font-weight:900}
+.cel .hd small{font-size:11.5px;opacity:.92}
+.cel .dias{display:flex;gap:5px;padding:10px 10px 4px;overflow:hidden}
+.cel .dias span{flex:1;text-align:center;font-size:11px;font-weight:800;color:var(--muted);background:#fff;border:1.5px solid #E6DCFA;border-radius:9px;padding:5px 0;transition:.25s}
+.cel .dias span.ok{background:#E7F7EC;border-color:var(--green);color:var(--gd)}
+.cel .dias span.sel{background:var(--c);border-color:var(--c);color:#fff}
+.cel .corpo{padding:6px 10px 12px;min-height:292px}
+.cel .bl{background:#fff;border:1.5px solid #E6DCFA;border-radius:12px;padding:8px 10px;margin-top:7px;opacity:0;transform:translateY(8px);transition:.35s}
+.cel .bl.on{opacity:1;transform:none}
+.cel .bl b{display:block;font-size:11.5px;letter-spacing:.06em;color:var(--cd);font-weight:900;margin-bottom:3px}
+.cel .bl p{font-size:13px;color:var(--ink);line-height:1.35;display:flex;gap:6px;align-items:flex-start;margin:3px 0}
+.cel .bl p i{font-style:normal;flex:0 0 auto;width:16px;height:16px;border-radius:50%;border:2px solid #cfc4be;margin-top:1px}
+.cel .vazio{font-size:13.5px;color:var(--muted);text-align:center;padding:60px 18px 0}
+.cel .go{display:block;width:calc(100% - 20px);margin:0 10px 12px;border:0;border-radius:12px;padding:13px;background:var(--vinho);color:#fff;font-weight:900;font-size:15px;font-family:inherit;cursor:pointer}
+.cel .go.feito{background:var(--green)}
+.cel .rel{position:absolute;right:12px;top:30px;font-size:11px;background:#fff;color:var(--cd);font-weight:800;border-radius:99px;padding:3px 9px;opacity:0;transition:.3s}
+.cel .rel.on{opacity:1}
+.passos3{text-align:left;margin-top:12px;display:flex;flex-direction:column;gap:10px}
+.passos3 div{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1.5px solid #E6DCFA;border-radius:14px;padding:12px}
+.passos3 em{flex:0 0 32px;height:32px;border-radius:50%;background:var(--c);color:#fff;font-style:normal;font-weight:900;display:flex;align-items:center;justify-content:center}
+.passos3 b{display:block;color:var(--ink);font-size:15.5px}
+.passos3 span{font-size:14px;color:var(--txt)}
+.bonus{text-align:left;margin-top:12px;display:flex;flex-direction:column;gap:10px}
+.bonus div{border:2px dashed var(--c);border-radius:16px;padding:12px 14px;background:var(--bg1);position:relative}
+.bonus small{display:inline-block;background:var(--vinho);color:#FFD15C;font-weight:900;font-size:11px;letter-spacing:.08em;border-radius:99px;padding:2px 9px}
+.bonus b{display:block;font-size:16px;color:var(--ink);margin:5px 0 2px}
+.bonus p{font-size:14px;margin:0}
+.bonus em{position:absolute;right:12px;top:12px;font-style:normal;font-size:12.5px;font-weight:800;color:var(--red);text-decoration:line-through}
+.depo{background:#fff;border:1.5px solid #E6DCFA;border-radius:16px;padding:12px 14px;text-align:left;margin-top:12px;font-size:14.5px}
+.depo b{color:var(--vinho)}
+</style>
+<style>
+h1.h1big{font-size:34px;line-height:1.08;margin:8px 0 4px;letter-spacing:-.02em}
+.h1sub{font-size:21px;font-weight:900;color:var(--vinho);margin:0 0 8px}
+h2{font-size:24px!important}
+.dentro{text-align:left;margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.dentro p{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1.5px solid #E6DCFA;border-radius:14px;padding:11px 12px;font-size:20px;margin:0}
+.dentro span{font-size:14px;color:var(--txt);line-height:1.35}
+.dentro b{display:block;font-size:15.5px;color:var(--ink)}
+/* iPhone */
+.iph{position:relative;width:300px;height:620px;margin:16px auto 0;border-radius:52px;padding:11px;background:linear-gradient(145deg,#3a3a3d,#111 40%,#2b2b2e 70%,#0d0d0f);box-shadow:0 0 0 2px #6b6b70 inset,0 0 0 1px #1a1a1a,0 22px 45px rgba(46,16,101,.28)}
+.iph .bt{position:absolute;width:4px;background:#2a2a2d;border-radius:3px}
+.iph .b1{left:-4px;top:110px;height:26px}.iph .b2{left:-4px;top:150px;height:48px}.iph .b3{left:-4px;top:206px;height:48px}.iph .b4{right:-4px;top:170px;height:74px}
+.iph .scr{position:relative;width:100%;height:100%;border-radius:42px;overflow:hidden;background:#FAF7FF;text-align:left;display:flex;flex-direction:column}
+.iph .sb{display:flex;align-items:center;justify-content:space-between;padding:12px 22px 4px 26px;height:44px;font-size:14px;color:#111;flex:0 0 auto;position:relative}
+.iph .sb b{font-weight:700;color:#111}
+.iph .di{position:absolute;left:50%;top:9px;transform:translateX(-50%);width:88px;height:26px;background:#000;border-radius:20px}
+.iph .ics{display:flex;gap:5px;align-items:center}.iph .ics svg{height:11px;fill:#111}
+.iph .bat{width:23px;height:11px;border:1.5px solid #111;border-radius:3.5px;padding:1px;position:relative}
+.iph .bat:after{content:'';position:absolute;right:-4px;top:3px;width:2px;height:4px;background:#111;border-radius:0 1px 1px 0}
+.iph .bat i{display:block;height:100%;width:78%;background:#111;border-radius:1.5px}
+.iph .ap{flex:1;overflow-y:auto;padding:4px 12px 10px;scrollbar-width:none}.iph .ap::-webkit-scrollbar{display:none}
+.iph .tb{flex:0 0 auto;display:flex;border-top:1px solid #E6DCFA;background:#fff;padding:6px 4px 18px}
+.iph .tb button{flex:1;border:0;background:none;font-family:inherit;font-size:10px;font-weight:700;color:#9a8f8a;display:flex;flex-direction:column;align-items:center;gap:1px;cursor:pointer}
+.iph .tb button i{font-style:normal;font-size:18px;filter:grayscale(1);opacity:.6}
+.iph .tb button.on{color:var(--cd)}.iph .tb button.on i{filter:none;opacity:1}
+.iph .hb{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);width:110px;height:4px;border-radius:9px;background:#111}
+.iph .tst{position:absolute;left:12px;right:12px;bottom:78px;background:var(--vinho);color:#fff;font-size:12.5px;font-weight:700;border-radius:12px;padding:9px 12px;text-align:center;opacity:0;transform:translateY(8px);transition:.25s;pointer-events:none}
+.iph .tst.on{opacity:1;transform:none}
+.ap .hi{display:flex;align-items:center;gap:8px;margin:2px 0 8px}
+.ap .hi .lg{width:30px;height:30px;border-radius:9px;background:var(--c);display:flex;align-items:center;justify-content:center;font-size:16px}
+.ap .hi b{display:block;font-size:15px;color:var(--ink);line-height:1.1}.ap .hi small{font-size:11px;color:var(--muted)}
+.ap .pg{background:var(--bg1);border-radius:12px;padding:8px 10px;margin-bottom:8px}
+.ap .pg div{height:7px;background:#fff;border-radius:9px;overflow:hidden;margin-top:4px}.ap .pg i{display:block;height:100%;width:0;background:var(--green);border-radius:9px;transition:width .4s}
+.ap .pg span{font-size:11.5px;font-weight:700;color:var(--vinho)}
+.ap .ds{display:flex;gap:4px;margin-bottom:8px}
+.ap .ds button{flex:1;border:1.5px solid #E6DCFA;background:#fff;border-radius:9px;padding:5px 0;font-family:inherit;font-size:10.5px;font-weight:800;color:var(--muted);cursor:pointer}
+.ap .ds button.ok{border-color:#9fdcb3;color:var(--gd)}.ap .ds button.sel{background:var(--c);border-color:var(--c);color:#fff}
+.ap .st{font-size:10.5px;font-weight:900;letter-spacing:.07em;color:var(--cd);margin:8px 2px 4px}
+.ap .tk{display:flex;align-items:center;gap:8px;width:100%;background:#fff;border:1.5px solid #E6DCFA;border-radius:11px;padding:8px 9px;margin-bottom:5px;font-family:inherit;font-size:12.5px;color:var(--ink);text-align:left;cursor:pointer;line-height:1.3}
+.ap .tk .c{flex:0 0 20px;height:20px;border-radius:50%;border:2px solid #cfc4be;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:900;transition:.2s}
+.ap .tk.ok{background:#F2FBF5}.ap .tk.ok .c{background:var(--green);border-color:var(--green)}.ap .tk.ok .t{color:var(--muted);text-decoration:line-through}
+.ap .tk .m{margin-left:auto;font-size:10.5px;color:var(--muted);font-weight:700;flex:0 0 auto}
+.ap .sos{width:100%;border:1.5px dashed var(--c);background:var(--bg1);color:var(--cd);font-family:inherit;font-weight:800;font-size:12.5px;border-radius:11px;padding:9px;margin-top:4px;cursor:pointer}
+.ap .cd{background:#fff;border:1.5px solid #E6DCFA;border-radius:11px;padding:7px 10px;margin-bottom:5px;font-size:12px}
+.ap .cd b{display:block;font-size:11px;color:var(--cd);font-weight:900}
+.ap .kd{background:#fff;border:1.5px solid #E6DCFA;border-radius:12px;padding:9px 10px;margin-bottom:7px}
+.ap .kd .kh{display:flex;align-items:center;gap:8px;margin-bottom:5px}.ap .kd .kh em{font-style:normal;font-size:20px}
+.ap .kd .kh b{font-size:13.5px;color:var(--ink)}.ap .kd .kh small{margin-left:auto;font-weight:900;color:#B8862B;font-size:13px}
+.ap .vz{text-align:center;padding:40px 6px 0}
+.ap .vz .big{font-size:46px}.ap .vz b{display:block;font-size:16px;color:var(--ink);margin:6px 0 4px}.ap .vz p{font-size:12.5px;color:var(--muted);margin:0 0 14px}
+.ap .mt{width:100%;border:0;border-radius:12px;padding:13px;background:var(--green);color:#fff;font-family:inherit;font-weight:900;font-size:14px;box-shadow:0 4px 0 var(--gd);cursor:pointer;animation:pulse 2s infinite}
+.ap .ld{text-align:center;padding:70px 10px 0;font-size:13px;color:var(--muted)}
+.ap .ld .sp{width:34px;height:34px;border:4px solid #D8C8FB;border-top-color:var(--c);border-radius:50%;margin:0 auto 12px;animation:gira .8s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.ap .ld p{margin:4px 0;transition:.2s}.ap .ld p.ok{color:var(--gd);font-weight:700}
+</style>
+<style>
+/* chamada pra clicar no celular */
+.clq{display:flex;flex-direction:column;align-items:center;margin:14px 0 -4px}
+.clq span{background:var(--green);color:#fff;font-weight:900;font-size:17px;letter-spacing:.02em;padding:10px 20px;border-radius:999px;box-shadow:0 4px 0 var(--gd);animation:pulse 1.6s infinite}
+.clq svg{width:34px;height:40px;margin-top:4px;animation:desce 1s ease-in-out infinite}
+@keyframes desce{50%{transform:translateY(7px)}}
+.celw{position:relative;width:100%;max-width:380px;margin:0 auto}
+.sta{position:absolute;z-index:5;width:46px;height:38px;filter:drop-shadow(0 3px 0 rgba(0,0,0,.18));transition:top .45s ease,opacity .4s;pointer-events:none}
+.sta.sl{left:calc(50% - 150px - 44px);animation:vaiD .8s ease-in-out infinite}
+.sta.sr{right:calc(50% - 150px - 44px);animation:vaiE .8s ease-in-out infinite}
+@keyframes vaiD{50%{transform:translateX(7px)}}
+@keyframes vaiE{50%{transform:scaleX(-1) translateX(7px)}}
+.sta.sr{transform:scaleX(-1)}
+.sta.fora{opacity:0}
+@media(max-width:375px){.sta{width:38px;height:32px}.sta.sl{left:calc(50% - 150px - 30px)}.sta.sr{right:calc(50% - 150px - 30px)}}
+.mao{position:absolute;font-size:34px;pointer-events:none;z-index:6;animation:toca 1.2s ease-in-out infinite;transition:opacity .3s}
+@keyframes toca{0%,100%{transform:translate(0,0)}50%{transform:translate(-4px,-10px) scale(1.08)}}
+</style>
+<style>
+/* ---- app Finanças ---- */
+.ap .sal{background:linear-gradient(135deg,#2E1065,#5b2a4a);color:#fff;border-radius:14px;padding:11px 12px;margin-bottom:8px}
+.ap .sal small{font-size:10.5px;opacity:.8;font-weight:700;letter-spacing:.05em}
+.ap .sal b{display:block;font-size:24px;font-weight:900;line-height:1.1;margin:2px 0}
+.ap .sal span{font-size:11px;opacity:.85}
+.ap .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-bottom:8px}
+.ap .tri div{background:#fff;border:1.5px solid #E6DCFA;border-radius:11px;padding:6px 4px;text-align:center;font-size:10px;color:var(--muted);font-weight:700}
+.ap .tri b{display:block;font-size:13px;font-weight:900}
+.ap .tri .e b{color:var(--gd)}.ap .tri .g b{color:var(--red)}.ap .tri .s b{color:#B8862B}
+.ap .meta{display:flex;gap:10px;align-items:center;background:#fff;border:1.5px solid #E6DCFA;border-radius:12px;padding:9px 10px;margin-bottom:8px}
+.ap .ring{flex:0 0 58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:background .4s}
+.ap .ring i{width:44px;height:44px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900;font-size:13px;color:var(--ink)}
+.ap .meta b{display:block;font-size:12.5px;color:var(--ink)}.ap .meta small{display:block;font-size:11px;color:var(--muted);line-height:1.3}
+.ap .meta .ok{color:var(--gd);font-weight:900}
+.ap .gd{width:100%;border:0;border-radius:11px;padding:10px;background:var(--green);color:#fff;font-family:inherit;font-weight:900;font-size:13px;box-shadow:0 3px 0 var(--gd);cursor:pointer;margin-bottom:8px}
+.ap .gd.feito{background:#e7f6ec;color:var(--gd);box-shadow:none}
+.ap .cat{display:flex;align-items:center;gap:7px;font-size:11.5px;margin-bottom:5px;color:var(--ink)}
+.ap .cat span{flex:0 0 92px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ap .cat div{flex:1;height:8px;background:#EDE4FF;border-radius:9px;overflow:hidden}.ap .cat div i{display:block;height:100%;border-radius:9px;background:var(--c);transition:width .4s}
+.ap .cat em{font-style:normal;font-weight:800;font-size:11px;flex:0 0 48px;text-align:right}
+.ap .alr{background:#FFF7E6;border:1.5px solid #F3D38B;border-radius:11px;padding:8px 10px;font-size:11.5px;color:#7a5a12;margin:8px 0 4px;line-height:1.35}
+.ap .chips{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-bottom:8px}
+.ap .chips button{border:1.5px solid #E6DCFA;background:#fff;border-radius:11px;padding:8px 6px;font-family:inherit;font-size:12px;font-weight:800;color:var(--ink);cursor:pointer;text-align:left}
+.ap .chips button small{display:block;font-size:10.5px;color:var(--red);font-weight:800}
+.ap .chips button:active{transform:scale(.97)}
+.ap .lg2{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1.5px solid #E6DCFA;border-radius:10px;padding:7px 9px;margin-bottom:4px;font-size:12px}
+.ap .lg2 small{display:block;font-size:10px;color:var(--muted)}
+.ap .lg2 em{font-style:normal;font-weight:900;color:var(--red)}.ap .lg2.in em{color:var(--gd)}
+.ap .lg2.novo{animation:entra .4s}
+@keyframes entra{from{background:#FFF4CC;transform:translateY(-4px)}}
+.ap .md{width:100%;display:flex;gap:8px;align-items:center;background:#fff;border:1.5px solid #E6DCFA;border-radius:11px;padding:8px 9px;margin-bottom:5px;font-family:inherit;text-align:left;cursor:pointer}
+.ap .md em{font-style:normal;flex:0 0 26px;height:26px;border-radius:8px;background:var(--bg1);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:12px;color:var(--cd)}
+.ap .md.ok em{background:var(--green);color:#fff}
+.ap .md b{display:block;font-size:12px;color:var(--ink);line-height:1.25}.ap .md small{display:block;font-size:10.5px;color:var(--muted);line-height:1.3;margin-top:2px}
+.ap .md .dc{display:none;font-size:11px;color:var(--gd);font-weight:700;margin-top:4px}.ap .md.ab .dc{display:block}
+.ap .bm{font-size:12px;text-align:center;border-radius:10px;padding:7px;font-weight:900;margin-bottom:8px}
+.ap .bm.sim{background:#e7f6ec;color:var(--gd)}.ap .bm.nao{background:#F5F0FF;color:var(--cd)}
+.ap .hist{display:flex;align-items:flex-end;gap:6px;height:74px;margin:6px 0 4px;padding:0 4px}
+.ap .hist div{flex:1;text-align:center;font-size:9.5px;color:var(--muted);font-weight:700}
+.ap .hist i{display:block;border-radius:6px 6px 2px 2px;margin-bottom:3px}
+</style>
+<style>#wiapy_upsell{margin-top:14px}#wiapy_upsell button{width:100%!important;line-height:1.2}#wiapy_upsell a{display:block;margin-top:12px;font-size:13.5px;text-align:center}</style>
+<script src="https://wiapy.com/sell/1.0.0/sell.min.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo"><svg style="border-radius:26%" aria-hidden="true" viewBox="92 92 840 840"><defs><linearGradient id="lgv" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#43108F"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs><rect width="1024" height="1024" fill="url(#lgv)"/><path d="M555.0 716.6C576.4 713.0 597.0 705.8 597.0 701.9C597.0 700.7 591.0 697.9 578.5 693.4C544.9 681.3 519.2 658.9 498.0 623.3C483.5 599.0 473.8 578.4 446.0 513.2C407.9 423.5 390.2 392.2 361.9 364.0C325.3 327.5 274.4 311.9 216.8 319.5C181.8 324.1 179.7 329.3 207.9 341.5C270.1 368.4 289.9 397.2 344.3 539.5C397.4 678.5 461.6 732.5 555.0 716.6ZM590.1 644.1C611.9 635.7 632.9 611.3 652.9 571.3C662.5 552.0 669.5 535.2 689.4 483.3C729.0 380.1 754.8 346.9 809.3 329.4C845.0 318.0 823.3 303.0 771.0 303.0C725.6 303.0 689.5 318.3 656.4 351.6C629.6 378.6 610.2 412.6 580.8 484.5C550.8 558.0 537.5 583.3 517.7 604.7L512.0 610.8L518.0 618.4C537.2 642.6 566.8 653.1 590.1 644.1Z" fill="#FFF8F0"/><path d="M438 458a70 70 0 0 1 140 0Z" fill="#FFB59E"/><g stroke="#FFB59E" stroke-width="26" stroke-linecap="round"><path d="M508 352v-38M434 380l-22-30M582 380l22-30"/></g></svg>VIDA EM ORDEM</div>
+
+  <div class="prog"><div class="t"><span>Quase pronto ✓</span><b id="pct">0%</b></div><div class="bar"><i id="pbar"></i></div><small>Seu acesso já está garantido. Último ajuste do seu plano.</small></div>
+
+  <span class="alerta">⚠️ ÚLTIMA COISA. LEIA ANTES DE SAIR</span>
+  <h1 class="h1big">Chega de o dinheiro <span class="hl">acabar antes do mês</span></h1>
+  <p class="h1sub">Veja pra onde vai cada real.</p>
+  <p class="sub">Uma área nova <b>dentro do seu app</b>: ela mostra <b>quanto dá pra gastar hoje</b> sem apertar, pra onde foi cada real e onde o dinheiro está vazando. Você anota um gasto em <b>2 toques</b> e vê o mês sobrar.</p>
+
+  <div class="pa-promessa"><div><i>💸</i>Quanto gastar hoje</div><div><i>🧾</i>Gasto em 2 toques</div><div><i>🐷</i>Caixinhas</div><div><i>🔓</i>Sair das dívidas</div></div>
+
+  <h2>Veja funcionando <span class="hl">agora</span> 👇</h2>
+  <p class="muted">Não é foto: é o app funcionando. <b>Toque nas abas</b> e role a tela pra ver tudo.</p>
+  <div class="clq"><span>👆 TOQUE NAS ABAS E VEJA</span><svg viewBox="0 0 34 40"><path d="M11 0h12v22h10L17 40 1 22h10z" fill="#22A55A" stroke="#178A47" stroke-width="2" stroke-linejoin="round"/></svg></div>
+  <div class="celw" id="celw">
+  <svg class="sta sl" id="sl" viewBox="0 0 48 40"><path d="M1 13h25V2l21 18-21 18V27H1z" fill="#22A55A" stroke="#178A47" stroke-width="2" stroke-linejoin="round"/></svg>
+  <svg class="sta sr" id="sr" viewBox="0 0 48 40"><path d="M1 13h25V2l21 18-21 18V27H1z" fill="#22A55A" stroke="#178A47" stroke-width="2" stroke-linejoin="round"/></svg>
+  <span class="mao" id="mao">👆</span>
+  <div class="iph" id="cel">
+    <i class="bt b1"></i><i class="bt b2"></i><i class="bt b3"></i><i class="bt b4"></i>
+    <div class="scr">
+      <div class="sb"><b>9:41</b><span class="di"></span><span class="ics"><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.5 5.6 8.9a3.4 3.4 0 0 1 4.8 0Z"/><path d="M3.4 6.7a6.5 6.5 0 0 1 9.2 0l-1.4 1.5a4.5 4.5 0 0 0-6.4 0Z"/><path d="M1.1 4.4a9.8 9.8 0 0 1 13.8 0l-1.4 1.5a7.8 7.8 0 0 0-11 0Z"/></svg><span class="bat"><i></i></span></span></div>
+      <div class="ap" id="ap"></div>
+      <div class="tb" id="tb"></div>
+      <div class="hb"></div>
+      <div class="tst" id="tst"></div>
+    </div>
+  </div>
+  </div>
+  
+  <p class="dica">👆 Troque entre Resumo, Caixinhas e Dívidas e role a tela</p>
+  <a class="btn-sim" href="#oferta" id="sim-topo" style="animation:none;font-size:16px;padding:14px">QUERO O MEU DINHEIRO SOBRANDO ⬇</a>
+
+  <h2>Como o dinheiro <span class="hl">passa a sobrar</span></h2>
+  <div class="passos3">
+    <div><em>1</em><p><b>Coloque o que entra</b><span>Salário, um extra, o que for. E as contas fixas do mês. Leva 1 minuto.</span></p></div>
+    <div><em>2</em><p><b>Anote cada gasto em 2 toques</b><span>Mercado, lanche, farmácia, Uber. Tocou, anotou. Sem planilha, sem fazer conta.</span></p></div>
+    <div><em>3</em><p><b>Saiba quanto dá pra gastar hoje</b><span>O app faz a conta por você e mostra onde cortar pra sobrar no fim do mês.</span></p></div>
+  </div>
+
+  <h2>Por que o mês <span class="hl">para de apertar</span></h2>
+  <div class="cmp">
+    <div class="no"><b>SEM O DINHEIRO EM ORDEM</b><p>✕ Dia 20 e o dinheiro já foi</p><p>✕ Não sabe pra onde ele foi</p><p>✕ Lanche e "besteirinha" somem com tudo</p><p>✕ Guardar fica pra "mês que vem"</p></div>
+    <div class="yes"><b>COM O DINHEIRO EM ORDEM</b><p>✓ Sabe quanto dá pra gastar hoje</p><p>✓ Vê cada gasto por categoria</p><p>✓ O app aponta o vazamento</p><p>✓ Um plano pra sair das dívidas, uma por vez</p></div>
+  </div>
+  <div class="ganhos"><div><b>2</b>toques pra anotar um gasto</div><div><b>1</b>número: quanto gastar hoje</div><div><b>1</b>dívida por vez, até zerar</div></div>
+
+  <h2>O que vem <span class="hl">dentro do Dinheiro em Ordem</span></h2>
+  <div class="dentro">
+    <p>💸 <span><b>Quanto dá pra gastar hoje</b>Um número só, no topo da tela. Se você respeitar, o mês fecha sobrando.</span></p>
+    <p>🧾 <span><b>Gasto anotado em 2 toques</b>Botões prontos: mercado, lanche, farmácia, transporte. Sem digitar quase nada.</span></p>
+    <p>🚨 <span><b>Alerta de vazamento</b>O app mostra a categoria que mais comeu o seu dinheiro e quanto sobra se você cortar metade.</span></p>
+    <p>🐷 <span><b>Caixinhas com objetivo</b>Viagem, reserva, Natal: diga quanto quer juntar e até quando, e o app mostra quanto guardar por semana.</span></p>
+    <p>🔓 <span><b>Plano pra sair das dívidas</b>Liste o que deve e o app diz qual pagar primeiro e quanto falta pra zerar cada uma.</span></p>
+  </div>
+
+  <h2>E você ainda leva <span class="hl">3 bônus</span></h2>
+  <div class="bonus">
+    <div><small>BÔNUS 1</small><em>R$37</em><b>🐷 Desafio da Reserva 30 dias</b><p>Um valor pequeno por dia, marcado no app. No fim do mês você tem uma reserva que nunca teve.</p></div>
+    <div><small>BÔNUS 2</small><em>R$27</em><b>💬 Mensagens prontas pra negociar dívida</b><p>Pedir desconto pra quitar, parcela que cabe no mês, baixar o juro do cartão: é só copiar e mandar.</p></div>
+    <div><small>BÔNUS 3</small><em>R$29</em><b>🛒 Mercado que cabe no mês</b><p>Como montar a compra do mês pelo valor que você tem, sem passar do limite no caixa.</p></div>
+  </div>
+
+  <p class="vt" id="oferta">TUDO O QUE VOCÊ LEVA HOJE</p>
+  <div class="valor" id="valor"></div>
+  <div class="timer"><span>⏰ Essa condição some em:</span><b id="tmr">10:00</b></div>
+  <div class="preco"><div class="de">De R$230,00</div><div class="por">Hoje, só nesta página:</div><div class="val">R$24,90</div><small>Pagamento único · liberado na hora, dentro do seu app</small></div>
+  <div class="garantia"><div class="s"><img src="../imagens/selo-30-dias.webp" alt="Garantia de 30 dias" onerror="this.parentNode.classList.add('css');this.remove()"><span>30<small>DIAS</small></span></div><p><b>Garantia de 30 dias.</b> Se em 30 dias você não enxergar pra onde vai o seu dinheiro, é só pedir e devolvemos 100% do valor.</p></div>
+
+  <!-- WIAPY: botões de 1 clique entram aqui. Enquanto isso, botões de teste: -->
+  <div id="wiapy_upsell"></div>
+  <a class="btn-sim" id="sim" href="#">SIM! QUERO O MEU DINHEIRO SOBRANDO</a>
+  <a class="nao" id="nao" href="#">Não, obrigada. Prefiro continuar sem saber pra onde vai o meu dinheiro.</a>
+  <p class="rod">Vida em Ordem · Seu pedido principal já está aprovado e o acesso chega no seu e-mail.</p>
+</div>
+<script>
+/* ===== CONFIGURAÇÃO: só mexa aqui ===== */
+const U1 = new URLSearchParams(location.search).get('u1')==='1';  // comprou o Upsell 1?
+const CONFIG = {
+  pagina: U1 ? 'up_dinheiro_a' : 'up_dinheiro_b',
+  // só pra teste (na versão final quem redireciona é a Wiapy)
+  linkSim: '../down-socorro/?u2=1',                          // A e B: comprou → downsell
+  linkNao: U1 ? '../down-socorro/?u2=0' : '../promo-c/',      // A: recusou → downsell · B: recusou → Promo C
+  minutos: 10,
+  progresso: 90
+};
+</script>
+<script>
+const track=(t,n,p)=>{try{if(typeof fbq==='function'){t==='std'?fbq('track',n,p||{}):fbq('trackCustom',n,Object.assign({pagina:CONFIG.pagina},p||{}));}}catch(e){}};
+track('c', CONFIG.pagina+'_view');
+
+/* ---------- demonstração: o Finanças dentro do celular (só olhar: rolar e trocar de aba) ---------- */
+const R=v=>'R$'+v.toLocaleString('pt-BR',{minimumFractionDigits:0,maximumFractionDigits:0});
+const ENT=[['💼 Salário',2400],['💻 Extra: freela',300]];
+const CATS={'🏠 Aluguel':950,'🛒 Mercado':640,'💡 Luz, água e internet':260,'🍔 Lanche e iFood':210,'🚌 Transporte':160,'💊 Farmácia':80,'📦 Outros':100};
+const CX=[['✈️ Viagem de julho',1500,620],['🛟 Reserva de emergência',1000,410],['🎄 Natal do ano que vem',600,150]];
+const DIV=[['💳 Cartão de crédito',1840,'pague primeiro: juro mais alto'],['🏪 Crediário da loja',420,'depois do cartão'],['👩 Emprestado da irmã',300,'por último, sem juros']];
+const ST={tab:'pai'};
+const ap=document.getElementById('ap'), tb=document.getElementById('tb');
+const entrou=ENT.reduce((a,e)=>a+e[1],0), gastou=Object.values(CATS).reduce((a,b)=>a+b,0), sobra=entrou-gastou;
+function tabs(){const T=[['pai','💸','Resumo'],['gas','🐷','Caixinhas'],['met','🔓','Dívidas']];
+ tb.innerHTML=T.map(t=>`<button data-tab="${t[0]}" class="${ST.tab===t[0]?'on':''}"><i>${t[1]}</i>${t[2]}</button>`).join('');}
+function cab(sub){return `<div class="hi"><span class="lg">💰</span><span><b>Dinheiro em Ordem</b><small>${sub}</small></span></div>`;}
+function tela(){
+ tabs();
+ const mx=Math.max(...Object.values(CATS));
+ if(ST.tab==='pai'){
+  ap.innerHTML=cab('Dezembro · em ordem ✓')+`<div class="sal"><small>DÁ PRA GASTAR HOJE</small><b>${R(38)}</b><span>e o mês fecha sobrando ${R(sobra)}</span></div>
+  <div class="tri"><div class="e">Entrou<b>${R(entrou)}</b></div><div class="g">Saiu<b>${R(gastou)}</b></div><div class="s">Sobra<b>${R(sobra)}</b></div></div>
+  <div class="st">📊 PRA ONDE FOI O DINHEIRO</div>${Object.entries(CATS).sort((a,b)=>b[1]-a[1]).map(e=>`<div class="cat"><span>${e[0]}</span><div><i style="width:${Math.round(e[1]/mx*100)}%"></i></div><em>${R(e[1])}</em></div>`).join('')}
+  <div class="alr">🚨 <b>Vazamento:</b> lanche e iFood já levaram ${R(210)}. Cortando metade, sobram <b>+${R(105)}</b> no mês.</div>`;}
+ if(ST.tab==='gas'){
+  ap.innerHTML=cab('Caixinhas · juntando com objetivo')+CX.map(c=>{const p=Math.round(c[2]/c[1]*100);return `<div class="meta"><div class="ring" style="background:conic-gradient(#16A34A ${p*3.6}deg,#EDE4FF 0)"><i>${p}%</i></div><span><b>${c[0]}</b><small>${R(c[2])} de ${R(c[1])}</small><small>Guarde <b style="display:inline">${R(Math.round((c[1]-c[2])/26))}</b> por semana</small></span></div>`;}).join('')+
+  `<div class="alr" style="background:#F2FBF5;border-color:#9fdcb3;color:#0f7a37">💚 O app mostra quanto guardar por semana pra chegar lá na data.</div>`;}
+ if(ST.tab==='met'){
+  ap.innerHTML=cab('Plano pra sair das dívidas')+`<div class="sal" style="padding:8px 12px"><small>FALTA PAGAR</small><b style="font-size:20px">${R(DIV.reduce((a,d)=>a+d[1],0))}</b><span>no ritmo atual: zera em 9 meses</span></div>
+  <div class="st">🔓 ORDEM PRA PAGAR</div>${DIV.map((d,i)=>`<div class="lg2"><span>${i+1}. ${d[0]}<small>${d[2]}</small></span><em>${R(d[1])}</em></div>`).join('')}
+  <div class="alr">💬 Toque em "mensagens prontas" e peça desconto pra quitar o cartão.</div>`;}
+ ap.scrollTop=0;
+}
+/* só as abas respondem ao toque */
+let toques=0;
+tb.addEventListener('click',e=>{const t=e.target.closest('[data-tab]'); if(!t) return; ST.tab=t.dataset.tab; toques++; tela(); track('c',CONFIG.pagina+'_aba',{aba:ST.tab});});
+
+/* setas verdes apontam pras abas até ela tocar algumas vezes */
+function setas(){
+ const w=document.getElementById('celw'), sl=document.getElementById('sl'), sr=document.getElementById('sr'), m=document.getElementById('mao');
+ if(!w) return;
+ if(toques>=3){sl.classList.add('fora');sr.classList.add('fora');m.style.opacity=0;return;}
+ const bs=[...tb.querySelectorAll('button')], prox=bs[(bs.findIndex(x=>x.classList.contains('on'))+1)%bs.length], wr=w.getBoundingClientRect(), r=tb.getBoundingClientRect(), y=r.top-wr.top+r.height/2-24;
+ sl.style.top=sr.style.top=y+'px';
+ const pr=prox.getBoundingClientRect(); m.style.opacity=1; m.style.left=(pr.left-wr.left+pr.width*0.5)+'px'; m.style.top=(pr.top-wr.top+22)+'px';
+}
+const _tela=tela; tela=function(){_tela(); requestAnimationFrame(setas);};
+window.addEventListener('resize',setas);
+tela();
+
+/* ---------- valor ---------- */
+const VALORES=[["💸 Quanto dá pra gastar hoje","R$37,00"],["🧾 Gasto anotado em 2 toques","R$19,00"],["🚨 Alerta de vazamento","R$19,00"],["🐷 Caixinhas com objetivo","R$19,00"],["🔓 Plano pra sair das dívidas","R$43,00"],["🐷 Bônus 1: Desafio da Reserva 30 dias","R$37,00"],["💬 Bônus 2: Mensagens prontas pra negociar dívida","R$27,00"],["🛒 Bônus 3: Mercado que cabe no mês","R$29,00"],["Valor total","R$230,00","tot"]];
+document.getElementById('valor').innerHTML=VALORES.map(v=>`<div class="${v[2]||''}"><span>${v[0]}</span><em>${v[1]}</em></div>`).join('');
+
+/* ---------- progresso ---------- */
+setTimeout(()=>{ document.getElementById('pbar').style.width=CONFIG.progresso+'%'; let p=0; const iv=setInterval(()=>{ p+=2; if(p>=CONFIG.progresso){p=CONFIG.progresso;clearInterval(iv);} document.getElementById('pct').textContent=p+'%'; },28); },300);
+
+/* ---------- cronômetro ---------- */
+(function(){ const el=document.getElementById('tmr'); let fim; const key='fim_'+CONFIG.pagina;
+  try{ fim=+sessionStorage.getItem(key); }catch(e){}
+  if(!fim||fim<Date.now()){ fim=Date.now()+CONFIG.minutos*60000; try{sessionStorage.setItem(key,fim);}catch(e){} }
+  const tick=()=>{ const s=Math.max(0,Math.round((fim-Date.now())/1000)); el.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'); };
+  tick(); setInterval(tick,1000); })();
+
+/* ---------- botões de teste (mantêm os parâmetros da URL) ---------- */
+const qs=location.search.replace(/^\?/,'');
+const comQs=u=>u+(qs?(u.indexOf('?')>-1?'&':'?')+qs:'');
+document.getElementById('sim-topo').addEventListener('click',e=>{ e.preventDefault(); track('c',CONFIG.pagina+'_cta_topo'); document.getElementById('oferta').scrollIntoView({behavior:'smooth',block:'start'}); });
+document.getElementById('sim').addEventListener('click',e=>{ e.preventDefault(); track('c',CONFIG.pagina+'_comprar'); location.href=comQs(CONFIG.linkSim); });
+document.getElementById('nao').addEventListener('click',e=>{ e.preventDefault(); track('c',CONFIG.pagina+'_recusou'); location.href=comQs(CONFIG.linkNao); });
+
+/* ---------- Wiapy: botão de compra com 1 clique ----------
+   Só aparece quando a pessoa chega aqui depois de uma compra (a Wiapy manda ?wiapy_sell=...).
+   Sem isso a página fica em modo de teste, com os botões verdes de teste. */
+(function(){
+  const WIAPY_ID = (new URLSearchParams(location.search).get('u1')==='1' ? '6b2f620c5b076a4865de095b' : '6b2f62636b84b5c38186c2e1');
+  const qp = new URLSearchParams(location.search);
+  if(!qp.get('wiapy_sell') || typeof initWiapyUpsell !== 'function') return;
+  const recusa = new URL(CONFIG.linkNao, location.href);
+  qp.forEach((v,k)=>{ if(k!=='wiapy_sell' && !recusa.searchParams.has(k)) recusa.searchParams.set(k,v); });
+  const sim=document.getElementById('sim'), nao=document.getElementById('nao');
+  const txtSim=sim.textContent.trim(), txtNao=nao.textContent.trim();
+  sim.style.display='none'; nao.style.display='none';
+  initWiapyUpsell({
+    elementId: 'wiapy_upsell',
+    linkUrl: 'https://pay.wiapy.com/checkout/' + WIAPY_ID,
+    linkText: txtSim,
+    linkTarget: '_self',
+    refusalLinkUrl: recusa.href,
+    refusalLinkText: txtNao,
+    refusalLinkColor: '#6b6b6b',
+    oneClick: true,
+    processingText: 'Processando seu pedido...',
+    styles: { backgroundColor:'#16A34A', hoverBackgroundColor:'#0f7a37', color:'#fff', fontSize:'18px', fontWeight:'900',
+      padding:'18px 16px', borderRadius:'14px', width:'100%', boxShadow:'0 5px 0 #0f7a37', fontFamily:"'Inter',system-ui,sans-serif", hoverTransform:'scale(1.02)' }
+  });
+  document.getElementById('wiapy_upsell').addEventListener('click', e=>{
+    if(e.target.closest('button')) track('c', CONFIG.pagina+'_comprar');
+    else if(e.target.closest('a')) track('c', CONFIG.pagina+'_recusou');
+  }, true);
+})();
+</script>
+</body>
+</html>
